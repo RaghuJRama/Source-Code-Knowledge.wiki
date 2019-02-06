@@ -11,6 +11,12 @@ Console.WriteLine(stringOne + stringTwo + stringThree);
 
 ###  String Builder
 
+##### Example 1
+
 ```cs
-var stringOne = "Hello ";
+var sb = new StringBuilder();
+sb.Append("It was the best of times, it was the worst of times");
+sb.Append("it was the age of wisdom");
+sb.Append("it was the age of foolishness");
+Console.WriteLine(sb.ToString());
 ```
