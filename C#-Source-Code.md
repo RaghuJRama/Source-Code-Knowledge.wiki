@@ -1,3 +1,4 @@
+## Building strings with StringBuilder
 ### String Concatenation
 
 ```cs
